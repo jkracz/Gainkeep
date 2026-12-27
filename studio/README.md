@@ -58,7 +58,7 @@ A misspelt muscle or joint stops the render with a list of the names you can use
 
 ## Changing the figures
 
-The figures start from [MakeHuman's](https://github.com/makehumancommunity/makehuman) base body, which is released under CC0. This rebuilds everything in `models/` in about a minute:
+The figures start from [MakeHuman's](https://github.com/makehumancommunity/makehuman) base body, which is released under CC0. The finished figures are MIT licensed, like the rest of this repo. This rebuilds everything in `models/` in about a minute:
 
 ```sh
 cd studio/builder
