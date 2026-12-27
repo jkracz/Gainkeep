@@ -24,6 +24,10 @@ The engineers working on this codebase spend their whole days working with AI ag
 - Put user-facing strings in `Localizable.xcstrings` and `InfoPlist.xcstrings`, not in hard-coded literals.
 - Never commit signing material, team IDs or personal bundle identifiers.
 
+## Exercise videos
+
+`exercises/` and `studio/` make exercise videos and are separate from the iOS app. Read `studio/README.md` before adding or changing an exercise. After any change, render both figures and look at the `-frames.png` strips yourself before calling it done. Never commit rendered videos or the files in `studio/models`.
+
 ## Agent skills
 
 ### Issue tracker

@@ -1,0 +1,20 @@
+{
+  "name": "gainsday-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "models": "node scripts/fetch-models.mjs",
+    "models:pack": "node scripts/pack-models.mjs",
+    "render": "node scripts/render.mjs",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.188.0",
+    "puppeteer-core": "^26.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

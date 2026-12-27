@@ -40,6 +40,8 @@ In Xcode, ⌘U on the Gainkeep scheme runs both the SyncCore tests and the app's
 - `Packages/SyncCore`: domain types, the sync engine, and protocols (ports) for every side effect. `SyncCoreTesting` holds in-memory fakes of each port for tests and previews.
 - `Gainkeep`: the SwiftUI app and the adapters that implement SyncCore's ports with HealthKit, EventKit, SwiftData and iCloud.
 - `GainkeepTests`: tests for the app target.
+- `exercises`: one file per exercise, describing its movement, muscles and camera. The app doesn't show these yet.
+- `studio`: turns those files into exercise videos. See [its README](studio/README.md).
 
 User-facing strings live in String Catalogs (`Localizable.xcstrings` and `InfoPlist.xcstrings`), so translations can be added there.
 
