@@ -9,7 +9,7 @@ Draws the exercise videos: a man and a woman in a grey anatomy style, with the w
 
 ## Setup
 
-You need Node 22 or later, Google Chrome and ffmpeg (`brew install ffmpeg`).
+You need Node 22.12 or later, Google Chrome and ffmpeg (`brew install ffmpeg`).
 
 ```sh
 cd studio

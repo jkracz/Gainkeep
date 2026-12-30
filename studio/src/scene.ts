@@ -72,6 +72,16 @@ export class ExerciseScene {
     renderer.render(this.scene, this.camera);
   }
 
+  /** Frees the graphics memory. The textures stay, because every figure shares them. */
+  dispose() {
+    this.scene.traverse((object) => {
+      if (!(object instanceof THREE.Mesh)) return;
+      object.geometry.dispose();
+      object.material.dispose();
+      if (object instanceof THREE.SkinnedMesh) object.skeleton.dispose();
+    });
+  }
+
   private putInHand(weight: THREE.Group, side: string) {
     const at = (bone: string, end?: 'tail') => this.figure.worldPosition(`${bone}.${side}`, end);
     weight.position.copy(at('finger3-1')).lerp(at('finger3-2', 'tail'), 0.5).lerp(at('wrist'), 0.06);

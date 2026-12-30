@@ -14,7 +14,8 @@ if (!/^\d+$/.test(version ?? '')) {
 const root = fileURLToPath(new URL('..', import.meta.url));
 const name = `models-${version}.tar.gz`;
 const files = readdirSync(`${root}models`).filter((file) => !file.startsWith('.'));
-execFileSync('tar', ['-czf', `${root}${name}`, '-C', `${root}models`, ...files], {
+// Without --numeric-owner, the archive would carry your computer's username.
+execFileSync('tar', ['--numeric-owner', '-czf', `${root}${name}`, '-C', `${root}models`, ...files], {
   env: { ...process.env, COPYFILE_DISABLE: '1' },
 });
 

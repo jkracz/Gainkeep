@@ -10,6 +10,8 @@ const HEIGHT = 900;
 const canvas = document.querySelector<HTMLCanvasElement>('#view')!;
 const renderer = createRenderer(canvas, WIDTH, HEIGHT);
 
+let current: ExerciseScene | undefined;
+
 /** What scripts/render.mjs uses to draw. */
 const studio = {
   exercises: [...EXERCISES.keys()],
@@ -18,6 +20,8 @@ const studio = {
     const exercise = EXERCISES.get(id);
     if (!exercise) throw new Error(`No exercise called ${id}`);
     const scene = await ExerciseScene.load(exercise, who, WIDTH / HEIGHT);
+    current?.dispose();
+    current = scene;
     const picture = (t: number) => {
       scene.pose(t);
       scene.draw(renderer);

@@ -70,6 +70,14 @@ async function getTexture(path: string) {
   return texture;
 }
 
+/** Both figures use the same three pictures, so they're loaded once and kept. */
+let textures: Promise<Record<string, THREE.Texture>> | undefined;
+
+async function loadTextures() {
+  const [tInk, tMask, tShade] = await Promise.all(['/ink.png', '/mask.png', '/shade.png'].map(getTexture));
+  return { tInk: tInk!, tMask: tMask!, tShade: tShade! };
+}
+
 export class Figure {
   readonly group = new THREE.Group();
   readonly poser: Poser;
@@ -79,15 +87,14 @@ export class Figure {
 
   static async load(name: FigureName, lying: boolean) {
     const spec = FIGURES[name];
-    const [file, data, hair, ink, mask, shade] = await Promise.all([
+    textures ??= loadTextures();
+    const [file, data, hair, pictures] = await Promise.all([
       getJson<FigureFile>(`/${name}.json`),
       get(`/${name}.bin`).then((response) => response.arrayBuffer()),
       getJson<HairFile>(`/${name}-hair-${lying ? spec.hairLying : spec.hair}.json`),
-      getTexture('/ink.png'),
-      getTexture('/mask.png'),
-      getTexture('/shade.png'),
+      textures,
     ]);
-    return new Figure(spec, file, data, hair, { tInk: ink, tMask: mask, tShade: shade });
+    return new Figure(spec, file, data, hair, pictures);
   }
 
   private constructor(
