@@ -26,7 +26,7 @@ struct MatchingTests {
         #expect(notes.contains("Duration: 55 min"))
         #expect(notes.contains("Planned: 10:00\u{2009}–\u{2009}11:00\u{202F}AM"))
         #expect(WorkoutSection.isPresent(in: notes, workoutID: workout.id))
-        #expect(!notes.contains("Logged by Gainsday"))
+        #expect(!notes.contains("Logged by Gainkeep"))
         #expect(result.actions == [.adopt(workoutID: workout.id, eventID: planned.id, event.content, decidedBy: .rules)])
 
         let entry = try #require(await harness.ledger.allEntries.first)

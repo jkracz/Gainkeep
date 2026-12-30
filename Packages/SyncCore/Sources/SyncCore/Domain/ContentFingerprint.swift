@@ -54,7 +54,7 @@ public struct ContentFingerprint: Hashable, Codable, Sendable {
     /// Each field is length-prefixed, so text can't move from one field to the next
     /// unnoticed. Text is normalised, as Swift compares strings by canonical equivalence.
     private static func digest(_ kind: String, _ fields: [Field]) -> String {
-        var encoded = "gainsday.\(kind).\(version)"
+        var encoded = "gainkeep.\(kind).\(version)"
         for field in fields {
             switch field {
             case .text(let text), .optionalText(let text?):

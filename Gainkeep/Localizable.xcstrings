@@ -1,0 +1,552 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ · %@" : {
+      "shouldTranslate" : false
+    },
+    "%@ · %@ · %@" : {
+      "shouldTranslate" : false
+    },
+    "%@ · Sample" : {},
+    "%@ in the last 7 days" : {},
+    "%@: %lld workouts" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%@: %lld workout"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%@: %lld workouts"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld added" : {},
+    "%lld on" : {},
+    "%lld selected" : {},
+    "%lld skipped" : {},
+    "%lld skipped, shorter than %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld skipped, shorter than %2$@"
+          }
+        }
+      }
+    },
+    "%lld types on" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld type on"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld types on"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld workouts" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld workout"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld workouts"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld workouts · %@" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld workout · %@"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld workouts · %@"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld workouts found" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld workout found"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld workouts found"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "± %@" : {},
+    "A plan that doesn't overlap the workout must start within the time window of it, on the same day." : {},
+    "A plan whose title contains a keyword for the workout's type is matched to it." : {},
+    "Access" : {},
+    "Add" : {},
+    "Add %lld events" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Add %lld event"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Add %lld events"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Add %lld Events" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Add %lld Event"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Add %lld Events"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Add a keyword" : {},
+    "Add a separate event" : {},
+    "Add as a separate event" : {},
+    "Add event back" : {},
+    "Add events only, without full access" : {},
+    "Add only" : {},
+    "Add past workouts" : {},
+    "Add the event back?" : {},
+    "Add the past 7 days" : {},
+    "Add workouts" : {},
+    "Add workouts to" : {},
+    "Added %lld events." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Added %lld event."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Added %lld events."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Added by Gainkeep. It isn't part of your template." : {},
+    "Added from Health" : {},
+    "Added to %@ %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Added to %1$@ %2$@"
+          }
+        }
+      }
+    },
+    "Added to your calendar" : {},
+    "Adding workouts to %@" : {},
+    "Adds one event per workout" : {},
+    "Adds one event per workout to the calendar you chose, and only changes events it added or you matched." : {},
+    "After your run" : {},
+    "All" : {},
+    "Allow" : {},
+    "Allow both, then pick a calendar." : {},
+    "Allowed" : {},
+    "Also rename it" : {},
+    "Apple Health" : {},
+    "Apple Health workouts, added to a calendar you choose. No account needed." : {},
+    "Apple Intelligence isn't available on this iPhone right now, so unclear matches are decided as if the model were off. Otherwise Apple's on-device model decides when titles like \"Gym w/ Alex\" don't say what was planned, and nothing leaves your iPhone." : {},
+    "Apple's on-device model decides when titles like \"Gym w/ Alex\" don't say what was planned, and nothing leaves your iPhone. Whatever it can't decide gets a separate event, or waits for your review with a notification." : {},
+    "Apps" : {},
+    "Ask me about unclear matches" : {},
+    "Asks you if it isn't sure" : {},
+    "Automatic" : {},
+    "Background App Refresh is off, so workouts appear only when you open Gainkeep." : {},
+    "Background App Refresh isn't available, so workouts appear only when you open Gainkeep." : {},
+    "Before" : {},
+    "Built in" : {},
+    "Calendar" : {},
+    "Calendar access" : {},
+    "Calendar access is off" : {},
+    "Calendars you don't select are never read. With none selected, Gainkeep searches your destination and default calendars." : {},
+    "Cancel" : {},
+    "Choose what goes in %@." : {},
+    "Close" : {},
+    "Connect" : {},
+    "Continue" : {},
+    "Couldn't add the event" : {},
+    "Couldn't match" : {},
+    "Couldn't remove" : {},
+    "Couldn't undo" : {},
+    "Custom" : {},
+    "Cycling" : {},
+    "Date" : {},
+    "Default" : {},
+    "Default Calendar" : {},
+    "Destination" : {},
+    "Detailed" : {},
+    "Did you plan this workout?" : {},
+    "Distance" : {},
+    "Done" : {},
+    "Duration" : {},
+    "Easy pace by the river" : {},
+    "Elevation" : {},
+    "Elliptical" : {},
+    "Emoji" : {},
+    "End time" : {},
+    "Energy" : {},
+    "Event template" : {},
+    "Events you edit or delete yourself are left alone." : {},
+    "Events you planned near this workout appear here. Events with guests aren't listed, since changing them could email every guest." : {},
+    "Every app" : {},
+    "Fills in the run you planned instead of adding a copy." : {},
+    "Find it" : {},
+    "Finding plans" : {},
+    "Finish one and it shows up here and in your calendar." : {},
+    "For example, the name of your club or a weekly event. Case and accents don't matter." : {},
+    "Found in your calendar and linked again, so it isn't added twice" : {},
+    "From" : {},
+    "Full" : {},
+    "Functional Strength Training" : {},
+    "Gainkeep adds the event again as it was, and won't change it again." : {},
+    "Gainkeep can't add your workouts to your calendar. Turn calendar access back on in Settings." : {},
+    "Gainkeep can't read your workouts. Turn Health access back on in Settings." : {},
+    "Gainkeep couldn't tell whether a workout belongs to one of your planned events, so it hasn't added it yet. Open Gainkeep to review it." : {},
+    "Gainkeep deletes the event and won't add this workout again." : {},
+    "Gainkeep is open source, so you can check this for yourself." : {},
+    "Gainkeep puts your planned event back as it was, and adds the workout's own event again." : {},
+    "Gainkeep removes the workout's event, or puts your planned event back as it was. The workout then waits for your review again." : {},
+    "Gainkeep restores the event's earlier title, time and notes, and won't change it again." : {},
+    "Gainkeep restores the event's original title, time and notes, and won't change it again. The workout can get its own event, or be left out." : {},
+    "Get started" : {},
+    "Grant full access" : {},
+    "Health access is off" : {},
+    "Health isn't available on this device, so Gainkeep can't read your workouts." : {},
+    "Health isn't available on this device." : {},
+    "Heart rate" : {},
+    "HIIT" : {},
+    "Hiking" : {},
+    "History" : {},
+    "How it looks" : {},
+    "If a calendar is shared, others see your workouts too." : {},
+    "If you let Gainkeep read only the past 30 days of Health data, older workouts can't be added." : {},
+    "In the last 7 days" : {},
+    "It won't be added again. You can undo this." : {},
+    "Keep separate" : {},
+    "Keywords" : {},
+    "Left alone from now on because you edited the event" : {},
+    "Lines and title parts with a missing value are left out." : {},
+    "Make a new one in Calendar" : {},
+    "Match to a planned event" : {},
+    "Match to an event" : {},
+    "Matched by you to your planned event, and updated with the workout" : {},
+    "Matched to your planned event by its title, and updated with the workout" : {},
+    "Matched to your planned event by the on-device model, and updated with the workout" : {},
+    "matched your plan" : {},
+    "Matched your plan %@" : {},
+    "Max HR" : {},
+    "Minimal" : {},
+    "Missing some? Check Health → your profile → Apps → Gainkeep." : {},
+    "Morning Run · 10.2 km" : {},
+    "Moves to when you actually trained" : {},
+    "needs an answer" : {},
+    "No events to match" : {},
+    "No minimum" : {},
+    "No server, no account and no analytics. Your workouts are read and written on this iPhone." : {},
+    "No workouts in Health yet." : {},
+    "No workouts yet" : {},
+    "None" : {},
+    "Not changed because Gainkeep has add-only calendar access" : {},
+    "Not now" : {},
+    "Notes" : {},
+    "Off" : {},
+    "OK" : {},
+    "Only workouts from the apps you turn on are added." : {},
+    "Only workouts you start from now on" : {},
+    "Open in Calendar" : {},
+    "Other" : {},
+    "Pace" : {},
+    "Planned a run? When you do it, Gainkeep fills in that event instead of adding a copy." : {},
+    "Planned events" : {},
+    "Planned events are never changed. The workout is added as its own event." : {},
+    "Planned near this workout" : {},
+    "Preview" : {},
+    "Privacy & about" : {},
+    "Put the event back as it was?" : {},
+    "Put your planned event back as it was?" : {},
+    "Reads your workouts" : {},
+    "Reads your workouts from Health, and never writes to it." : {},
+    "Ready to sync" : {},
+    "Remove event" : {},
+    "Remove events when you delete a workout in Health" : {},
+    "Remove from calendar" : {},
+    "Remove this event?" : {},
+    "removed" : {},
+    "Removed “%@”" : {},
+    "Removed because the workout was deleted in Health" : {},
+    "Removed the workout details from your planned event" : {},
+    "Requires full calendar access" : {},
+    "Restore and add workout separately" : {},
+    "Restore and leave workout out" : {},
+    "Restore event" : {},
+    "Review this workout again?" : {},
+    "Rowing" : {},
+    "Run with Sam" : {},
+    "Runner" : {},
+    "Running" : {},
+    "Search calendars" : {},
+    "See how" : {},
+    "Select all" : {},
+    "Selected" : {},
+    "Separate" : {},
+    "Settings" : {},
+    "Shortest workout" : {},
+    "skipped" : {},
+    "Skipped" : {},
+    "Skipped because it started before syncing was set up" : {},
+    "Skipped because it was recorded by an app you didn't allow" : {},
+    "Skipped because it's already in your calendar" : {},
+    "Skipped because it's shorter than the minimum duration" : {},
+    "Skipped because this workout type is turned off" : {},
+    "So your calendar isn't empty" : {},
+    "Source" : {},
+    "Source code" : {},
+    "Speed" : {},
+    "Start syncing" : {},
+    "Start time" : {},
+    "Step %lld of %lld" : {},
+    "Strength Training" : {},
+    "Swimming" : {},
+    "Synced to %@ just now" : {},
+    "Synced to %@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Synced to %1$@, %2$@"
+          }
+        }
+      }
+    },
+    "Syncing is taking too long, because Health, Calendar or iCloud isn't responding. Try again later." : {},
+    "Syncing…" : {},
+    "Tap to insert" : {},
+    "That didn't work" : {},
+    "The calendar Gainkeep adds workouts to was deleted. Open Gainkeep to choose another." : {},
+    "The event may have changed or been deleted. Check your calendar, then try again." : {},
+    "The event moves to the workout's times and gains the workout in its notes, and the workout's separate event is removed. You can undo this from the workout." : {},
+    "The event moves to the workout's times and gains the workout in its notes. You can undo this from the workout." : {},
+    "The event or the workout may have changed. Check your calendar, then try again." : {},
+    "The planned event moves to the workout's times and gains its details. Its title stays yours unless Also rename it is on." : {},
+    "The workout may have changed in Health. Try again later." : {},
+    "This will create %lld events." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "This will create %lld event."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "This will create %lld events."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "This will update %lld planned events." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "This will update %lld planned event."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "This will update %lld planned events."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Time window" : {},
+    "Title" : {},
+    "To" : {},
+    "Today" : {},
+    "today, %@" : {},
+    "Turn on" : {},
+    "Turn on in Settings" : {},
+    "Turning a type on adds workouts you finish from now on." : {},
+    "Type" : {},
+    "Unclear matches" : {},
+    "Undo" : {},
+    "Undo choice" : {},
+    "Undo match" : {},
+    "Undo the match?" : {},
+    "undone" : {},
+    "Undone" : {},
+    "Update" : {},
+    "Update events when Health replaces a workout" : {},
+    "Update planned events" : {},
+    "Update the planned event" : {},
+    "updated" : {},
+    "Updated %lld planned events." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Updated %lld planned event."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Updated %lld planned events."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Updated because the workout changed in Health" : {},
+    "Upper Body" : {},
+    "Use destination and default calendars" : {},
+    "Use on-device model" : {},
+    "Version" : {},
+    "Waiting for your Gainkeep records to download from iCloud. With add-only access, workouts are added once they have, so none are added twice." : {},
+    "Waiting for your review" : {},
+    "Walking" : {},
+    "Was this “%@”?" : {},
+    "What syncs" : {},
+    "When a workout matches" : {},
+    "When a workout matches an event you planned, such as \"Run with Sam\", Gainkeep uses that event instead of adding another." : {},
+    "When several apps record the same workout, it's added once, using the Apple Watch's copy if there is one." : {},
+    "With add-only access, Gainkeep adds events but can't see them, so it can't keep them in step with Health. With full access, it finds the events it already added, so none are added twice." : {},
+    "With add-only access, Gainkeep can't update, undo or match events." : {},
+    "With add-only access, iOS picks your default calendar. Change it in Settings → Apps → Calendar." : {},
+    "Won't be added again because you deleted its event" : {},
+    "Workout" : {},
+    "Workout calendar is gone" : {},
+    "Workout types" : {},
+    "Workout waiting for review" : {},
+    "Workouts already in your calendar, and those your filters leave out, aren't added again." : {},
+    "Workouts since %@ are added, as before" : {},
+    "Yes, match it" : {},
+    "Yesterday" : {},
+    "yesterday, %@" : {},
+    "Yoga" : {},
+    "You changed this event in your calendar, so it's yours now and Gainkeep won't delete it." : {},
+    "You changed this workout's event in your calendar, so it's yours now and Gainkeep won't remove it." : {},
+    "Your keywords" : {},
+    "Your settings, and the list of events it added, are backed up to your own iCloud." : {},
+    "Your title and notes stay" : {},
+    "Your workouts, on your calendar." : {},
+    "yours now" : {},
+    "Nothing new to add in these dates." : {}
+  },
+  "version" : "1.0"
+}

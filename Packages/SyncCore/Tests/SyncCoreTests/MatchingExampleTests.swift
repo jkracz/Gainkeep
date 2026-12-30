@@ -40,7 +40,7 @@ struct MatchingExampleTests {
         #expect(example.start == workout.start)
         #expect(example.end == workout.end)
         let notes = try #require(example.notes)
-        #expect(notes.hasPrefix("Easy pace\n\n— Workout logged by Gainsday —\n"))
+        #expect(notes.hasPrefix("Easy pace\n\n— Workout logged by Gainkeep —\n"))
         #expect(notes.contains("Duration: 28 min"))
         #expect(notes.contains("Planned: 7:00\u{2009}–\u{2009}7:45\u{202F}AM"))
     }

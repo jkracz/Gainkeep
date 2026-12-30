@@ -10,6 +10,15 @@ extension Settings {
         return nil
     }
 
+    /// How many of the workouts the user's filters let in, starting from `start`, with
+    /// copies recorded by several apps counted once. Setup shows it before anything is synced.
+    public func eligibleWorkoutCount(in workouts: [Workout], since start: Date) -> Int {
+        var settings = self
+        settings.syncStartDate = start
+        return WorkoutCluster.clusters(of: settings.splitBySource(workouts).allowed)
+            .count { settings.skipReason(for: $0.preferred) == nil }
+    }
+
     /// Splits workouts into those from sources the allowlist lets in and the rest.
     /// With no allowlist, every source is allowed.
     func splitBySource(_ workouts: [Workout]) -> (allowed: [Workout], notAllowed: [Workout]) {

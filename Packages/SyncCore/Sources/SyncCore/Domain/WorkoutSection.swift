@@ -6,13 +6,13 @@ import Foundation
 ///
 /// The markers aren't localised, so the app can always recognise them.
 public enum WorkoutSection {
-    public static let startMarker = "— Workout logged by Gainsday —"
+    public static let startMarker = "— Workout logged by Gainkeep —"
 
     public static func endMarker(for workoutID: UUID) -> String {
         endMarkerPrefix + "\(workoutID.shortID) —"
     }
 
-    private static let endMarkerPrefix = "— End of Gainsday workout · "
+    private static let endMarkerPrefix = "— End of Gainkeep workout · "
 
     /// The section for a workout: its body between the two markers.
     public static func section(_ body: String, workoutID: UUID) -> String {
@@ -57,6 +57,11 @@ public enum WorkoutSection {
         let lines = notes.components(separatedBy: "\n")
         guard let range = anyRange(in: lines) else { return nil }
         return lines[range].joined(separator: "\n")
+    }
+
+    /// Whether a line of notes starts or ends a section.
+    static func isMarker(_ line: String) -> Bool {
+        line == startMarker || line.hasPrefix(endMarkerPrefix)
     }
 
     /// Whether the notes carry any workout's section.

@@ -19,7 +19,7 @@ struct TemplateSyncTests {
             Distance: 3.11 mi
             Pace: 9:39 /mi
 
-            — Logged by Gainsday · \(workout.shortID)
+            — Logged by Gainkeep · \(workout.shortID)
             """)
     }
 

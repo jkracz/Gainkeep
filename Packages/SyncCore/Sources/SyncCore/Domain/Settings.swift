@@ -50,6 +50,15 @@ public struct Settings: Hashable, Codable, Sendable {
     /// [v1.1] Also rename an adopted event to the title template, instead of keeping the user's title.
     public var renameMatchedEvents: Bool
 
+    /// Turns matching on the way its explanation describes: unclear matches ask the user
+    /// instead of adding a separate event. Leaves it alone when matching is already on, so a
+    /// choice made in settings stays.
+    public mutating func turnOnMatching() {
+        guard !matchingEnabled else { return }
+        matchingEnabled = true
+        holdUnclearMatchesForReview = true
+    }
+
     public init(
         enabledTypes: Set<WorkoutActivityType> = Settings.defaultEnabledTypes,
         minimumDuration: TimeInterval = 10 * 60,

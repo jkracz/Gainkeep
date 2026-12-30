@@ -1,6 +1,6 @@
 import Foundation
 
-/// The visible "— Logged by Gainsday · <shortId>" line at the end of an owned
+/// The visible "— Logged by Gainkeep · <shortId>" line at the end of an owned
 /// event's notes. It tells the user where the event came from, and lets the app
 /// recognise its own events after a reinstall.
 public enum Footer {
@@ -9,7 +9,7 @@ public enum Footer {
         prefix + workoutID.shortID
     }
 
-    private static let prefix = "— Logged by Gainsday · "
+    private static let prefix = "— Logged by Gainkeep · "
 
     /// The notes with the footer appended after a blank line.
     public static func appending(to notes: String, workoutID: UUID) -> String {
