@@ -41,7 +41,7 @@ extension CalendarReference {
     /// Stands for whichever calendar the user's settings send new events to. With
     /// add-only access iOS doesn't let the app choose a calendar, or even see which
     /// one this is, so it's the only destination there is.
-    public static let defaultCalendarID = "gainsday.default-calendar"
+    public static let defaultCalendarID = "gainkeep.default-calendar"
     /// The UI shows its own name for it: the title is only a fallback.
     public static let defaultCalendar = CalendarReference(id: defaultCalendarID, title: "Default Calendar")
 

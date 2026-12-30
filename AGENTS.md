@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Gainsday is an iPhone app (iOS 26+, SwiftUI) that copies workouts from Apple Health into a calendar the user picks. It has no server, no account and no analytics: everything runs on the phone, and the only cloud storage is the user's own iCloud.
+Gainkeep is an iPhone app (iOS 26+, SwiftUI) that copies workouts from Apple Health into a calendar the user picks. It has no server, no account and no analytics: everything runs on the phone, and the only cloud storage is the user's own iCloud.
 
 ## Communication
 
@@ -20,7 +20,7 @@ The engineers working on this codebase spend their whole days working with AI ag
 - Tests use Swift Testing (`import Testing`, `@Suite`, `@Test("plain-English behaviour")`, `#expect`), not XCTest. Engine tests build a `SyncHarness` (see `SyncHarness.swift` in the SyncCore tests), arrange the fakes, run a pass, then assert on the calendar, ledger and actions.
 - Get time from the `Clock` port, never from `Date()`, in SyncCore. Tests use `FixedClock`.
 - The app target defaults to `@MainActor` isolation (`SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor`, with approachable concurrency turned on). Mark an adapter `nonisolated` when it conforms to a `Sendable` port, as `SystemClock` does. SyncCore uses Swift 6 language mode.
-- The Xcode project uses synchronized folders, so files added under `Gainsday/` or `GainsdayTests/` are picked up without editing `project.pbxproj`.
+- The Xcode project uses synchronized folders, so files added under `Gainkeep/` or `GainkeepTests/` are picked up without editing `project.pbxproj`.
 - Put user-facing strings in `Localizable.xcstrings` and `InfoPlist.xcstrings`, not in hard-coded literals.
 - Never commit signing material, team IDs or personal bundle identifiers.
 
@@ -28,7 +28,7 @@ The engineers working on this codebase spend their whole days working with AI ag
 
 ### Issue tracker
 
-Issues and specs live in GitHub Issues on `jkracz/Gainsday`, managed with the `gh` CLI. See `docs/agents/issue-tracker.md`.
+Issues and specs live in GitHub Issues on `jkracz/Gainkeep`, managed with the `gh` CLI. See `docs/agents/issue-tracker.md`.
 
 ### Domain docs
 

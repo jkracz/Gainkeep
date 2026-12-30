@@ -13,9 +13,9 @@ struct WorkoutSectionTests {
         #expect(notes == """
         Bring gels
 
-        — Workout logged by Gainsday —
+        — Workout logged by Gainkeep —
         Duration: 55 min
-        — End of Gainsday workout · a1b2c3d4 —
+        — End of Gainkeep workout · a1b2c3d4 —
         """)
     }
 
@@ -29,9 +29,9 @@ struct WorkoutSectionTests {
         #expect(second == """
         Bring gels
 
-        — Workout logged by Gainsday —
+        — Workout logged by Gainkeep —
         Duration: 60 min
-        — End of Gainsday workout · a1b2c3d4 —
+        — End of Gainkeep workout · a1b2c3d4 —
         Added later by me
         """)
     }
@@ -39,9 +39,9 @@ struct WorkoutSectionTests {
     @Test("An event with no notes gets just the section")
     func emptyNotes() {
         #expect(WorkoutSection.replacing(in: nil, with: "Duration: 55 min", workoutID: Self.workoutID) == """
-        — Workout logged by Gainsday —
+        — Workout logged by Gainkeep —
         Duration: 55 min
-        — End of Gainsday workout · a1b2c3d4 —
+        — End of Gainkeep workout · a1b2c3d4 —
         """)
     }
 

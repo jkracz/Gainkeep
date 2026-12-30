@@ -33,7 +33,7 @@ struct SyncEngineTests {
             #expect(event.content.end == workout.end)
             #expect(event.availability == .free)
             #expect(event.content.title.contains("Running"))
-            #expect(event.content.notes?.hasSuffix("\n\n— Logged by Gainsday · \(workout.shortID)") == true)
+            #expect(event.content.notes?.hasSuffix("\n\n— Logged by Gainkeep · \(workout.shortID)") == true)
         }
         #expect(result.actions.count == 2)
         #expect(result.actions.allSatisfy { if case .create = $0 { true } else { false } })
@@ -138,7 +138,7 @@ struct SyncEngineTests {
         _ = try await harness.engine.run(.changes(since: nil))
 
         let event = try #require(await harness.calendar.allEvents.first)
-        #expect(event.content.notes?.contains("Logged by Gainsday") == false)
+        #expect(event.content.notes?.contains("Logged by Gainkeep") == false)
     }
 
     @Test("Before setup is finished, a pass reads nothing, writes nothing and keeps the anchor")
