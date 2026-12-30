@@ -21,6 +21,6 @@ execFileSync('tar', ['-czf', `${root}${name}`, '-C', `${root}models`, ...files],
 const sha256 = createHash('sha256')
   .update(readFileSync(root + name))
   .digest('hex');
-const url = `https://github.com/jkracz/Gainsday/releases/download/studio-models-${version}/${name}`;
+const url = `https://github.com/jkracz/Gainkeep/releases/download/studio-models-${version}/${name}`;
 writeFileSync(`${root}models.json`, `${JSON.stringify({ url, sha256 }, null, 2)}\n`);
 console.log(`Made studio/${name}. Attach it to a release tagged studio-models-${version}.`);
