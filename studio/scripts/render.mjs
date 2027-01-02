@@ -1,8 +1,8 @@
 // Renders exercises to video, plus a strip of frames to look over.
-//   npm run render -- hammer-curl            both figures
-//   npm run render -- hammer-curl woman      one figure
-//   npm run render -- all                    every exercise
-//   npm run render -- hammer-curl man 0.75   one picture, three quarters of the way through the lift
+//   pnpm render hammer-curl            both figures
+//   pnpm render hammer-curl woman      one figure
+//   pnpm render all                    every exercise
+//   pnpm render hammer-curl man 0.75   one picture, three quarters of the way through the lift
 import { spawn } from 'node:child_process';
 import { once } from 'node:events';
 import { existsSync } from 'node:fs';
@@ -22,10 +22,10 @@ function stop(message) {
   process.exit(1);
 }
 
-if (!id) stop('Say which exercise to render, such as: npm run render -- hammer-curl');
+if (!id) stop('Say which exercise to render, such as: pnpm render hammer-curl');
 if (who && !['man', 'woman'].includes(who)) stop(`There's no figure called ${who}. Use man or woman.`);
 if (lift && !(lift >= 0 && lift <= 1)) stop('The point in the lift is a number from 0 to 1.');
-if (!existsSync(`${root}models/man.bin`)) stop('The figures are missing. Run "npm run models" first.');
+if (!existsSync(`${root}models/man.bin`)) stop('The figures are missing. Run "pnpm models" first.');
 
 async function ffmpeg(args, frames) {
   const child = spawn('ffmpeg', ['-loglevel', 'error', '-y', ...args], {

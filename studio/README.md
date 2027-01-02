@@ -9,24 +9,24 @@ Draws the exercise videos: a man and a woman in a grey anatomy style, with the w
 
 ## Setup
 
-You need Node 22.12 or later, Google Chrome and ffmpeg (`brew install ffmpeg`).
+You need Node 22.12 or later, [pnpm](https://pnpm.io/installation), Google Chrome and ffmpeg (`brew install ffmpeg`).
 
 ```sh
 cd studio
-npm install
-npm run models
+pnpm install
+pnpm models
 ```
 
-`npm run models` downloads the figures (about 50 MB). They're attached to a GitHub release because they're too big for git.
+`pnpm models` downloads the figures (about 50 MB). They're attached to a GitHub release because they're too big for git.
 
 ## Rendering
 
 ```sh
-npm run render -- hammer-curl             # both figures
-npm run render -- hammer-curl woman       # one figure
-npm run render -- hammer-curl man 0.75    # one picture, three quarters of the way through the lift
-npm run render -- all                     # everything
-npm run check                             # type-check
+pnpm render hammer-curl             # both figures
+pnpm render hammer-curl woman       # one figure
+pnpm render hammer-curl man 0.75    # one picture, three quarters of the way through the lift
+pnpm render all                     # everything
+pnpm check                          # type-check
 ```
 
 Results go in `studio/out`, which isn't in git. Each video is one rep that loops, 1440 × 1800 at 30 frames a second. Next to it is a `-frames.png` strip of six moments, for checking the movement at a glance.
@@ -71,4 +71,4 @@ cache/venv/bin/python build.py
 
 The anatomy drawing is in `muscles.py`, body shapes are in `body.py` and `figures.py`, and hair is in `hair.py`. Clothes and colours are drawn when rendering, so they don't need a rebuild: see `src/figure/garments.ts` and `src/figure/style.ts`.
 
-To share a change, run `npm run models:pack -- 2` with the next version number, attach the file it makes to a new GitHub release, and commit `models.json`.
+To share a change, run `pnpm models:pack 2` with the next version number, attach the file it makes to a new GitHub release, and commit `models.json`.
