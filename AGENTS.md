@@ -15,12 +15,17 @@ The engineers working on this codebase spend their whole days working with AI ag
 - If you don't need anything from me, say "Nothing needed from you right now", and say whether the work is finished or still going.
 - Never bury a request for me in the middle of a long update.
 
+## Layout
+
+- `apps/ios` holds the iPhone app: the Xcode project, `Gainkeep`, `GainkeepTests` and `Packages/SyncCore`.
+- `apps/*`, `packages/*` and `studio` are one pnpm workspace with a single lockfile at the repo root. Use pnpm, not npm.
+
 ## Conventions
 
 - Tests use Swift Testing (`import Testing`, `@Suite`, `@Test("plain-English behaviour")`, `#expect`), not XCTest. Engine tests build a `SyncHarness` (see `SyncHarness.swift` in the SyncCore tests), arrange the fakes, run a pass, then assert on the calendar, ledger and actions.
 - Get time from the `Clock` port, never from `Date()`, in SyncCore. Tests use `FixedClock`.
 - The app target defaults to `@MainActor` isolation (`SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor`, with approachable concurrency turned on). Mark an adapter `nonisolated` when it conforms to a `Sendable` port, as `SystemClock` does. SyncCore uses Swift 6 language mode.
-- The Xcode project uses synchronized folders, so files added under `Gainkeep/` or `GainkeepTests/` are picked up without editing `project.pbxproj`.
+- The Xcode project uses synchronized folders, so files added under `apps/ios/Gainkeep/` or `apps/ios/GainkeepTests/` are picked up without editing `project.pbxproj`.
 - Put user-facing strings in `Localizable.xcstrings` and `InfoPlist.xcstrings`, not in hard-coded literals.
 - Never commit signing material, team IDs or personal bundle identifiers.
 
