@@ -183,7 +183,9 @@ settings:
 
 importers:
 
-  .:
+  .: {}
+
+  studio:
     dependencies:
       three:
         specifier: ^0.188.0

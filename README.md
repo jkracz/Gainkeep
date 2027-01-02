@@ -19,17 +19,17 @@ The code is open source so that you can check this for yourself.
 
 You need a Mac with Xcode 27 or later. The app runs on iOS 26 or later.
 
-1. Clone the repository and open `Gainkeep.xcodeproj`.
+1. Clone the repository and open `apps/ios/Gainkeep.xcodeproj`.
 2. Choose the **Gainkeep** scheme and an iPhone simulator, then press ⌘R to run.
 
 To run on your own iPhone, select the Gainkeep target and, under **Signing & Capabilities**, choose your own team and change the bundle identifier and iCloud container to ones you own. HealthKit and iCloud need a paid Apple Developer account.
 
 ## Testing
 
-The sync logic lives in **SyncCore**, a Swift package in `Packages/SyncCore` with no UI and no HealthKit, EventKit or CloudKit dependency. Its tests run on the Mac without a simulator:
+The sync logic lives in **SyncCore**, a Swift package in `apps/ios/Packages/SyncCore` with no UI and no HealthKit, EventKit or CloudKit dependency. Its tests run on the Mac without a simulator:
 
 ```sh
-cd Packages/SyncCore
+cd apps/ios/Packages/SyncCore
 swift test
 ```
 
@@ -37,9 +37,9 @@ In Xcode, ⌘U on the Gainkeep scheme runs both the SyncCore tests and the app's
 
 ## Project layout
 
-- `Packages/SyncCore`: domain types, the sync engine, and protocols (ports) for every side effect. `SyncCoreTesting` holds in-memory fakes of each port for tests and previews.
-- `Gainkeep`: the SwiftUI app and the adapters that implement SyncCore's ports with HealthKit, EventKit, SwiftData and iCloud.
-- `GainkeepTests`: tests for the app target.
+- `apps/ios/Packages/SyncCore`: domain types, the sync engine, and protocols (ports) for every side effect. `SyncCoreTesting` holds in-memory fakes of each port for tests and previews.
+- `apps/ios/Gainkeep`: the SwiftUI app and the adapters that implement SyncCore's ports with HealthKit, EventKit, SwiftData and iCloud.
+- `apps/ios/GainkeepTests`: tests for the app target.
 - `exercises`: one file per exercise, describing its movement, muscles and camera. The app doesn't show these yet.
 - `studio`: turns those files into exercise videos. See [its README](studio/README.md).
 
