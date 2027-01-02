@@ -1,5 +1,5 @@
 // Packs models/ for a GitHub release and records it in models.json. Run it after changing the figures.
-//   npm run models:pack -- 2          makes models-2.tar.gz, for the release studio-models-2
+//   pnpm models:pack 2          makes models-2.tar.gz, for the release studio-models-2
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 
 const version = process.argv[2];
 if (!/^\d+$/.test(version ?? '')) {
-  console.error('Give the new version number, such as: npm run models:pack -- 2');
+  console.error('Give the new version number, such as: pnpm models:pack 2');
   process.exit(1);
 }
 

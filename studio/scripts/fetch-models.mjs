@@ -1,6 +1,6 @@
 // Downloads the figures' files into models/. They're too big for git, so they're attached to a GitHub release.
-//   npm run models                    from the release in models.json
-//   npm run models -- file.tar.gz     from a copy you already have
+//   pnpm models                 from the release in models.json
+//   pnpm models file.tar.gz     from a copy you already have
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
